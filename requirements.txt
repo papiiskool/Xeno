@@ -1,0 +1,10 @@
+PyQt6
+ollama
+google-genai
+openai
+numpy
+SpeechRecognition
+pyaudio
+sherpa-onnx
+ddgs
+pyttsx3
